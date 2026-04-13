@@ -1,5 +1,5 @@
 ---
-name: background-supervisor
+name: background-supervisor-skill
 description: Enable automatic Python-based supervision for long-running Claude Code background Bash tasks. Use when you want background programs to emit periodic monitor output and have Claude Code review, verify, and rerun jobs after failures. Installs and maintains hook-driven monitoring in ~/.claude/settings.json.
 allowed-tools: "Bash,Read,Edit,Write"
 ---
